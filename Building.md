@@ -2,7 +2,7 @@ To build FrostByte from source
 
 You need the following things:
 
-- Would suggest having a POSIX-compliant unix-like operating system to build
+- Would suggest having a unix-like operating system to build
 
 - GNU make (BSD make will not work)
 
